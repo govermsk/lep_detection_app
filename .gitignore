@@ -1,0 +1,51 @@
+# =========     кэш  python    =========
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+
+# =========     Окружения (не особо надо, так как работаем из micromamba, но на всякий случай)    =========
+.venv/
+venv/
+env/
+.env
+
+
+# =========    файлы  IDE   =========
+.vscode/
+.idea/
+
+
+# =========    Всякие файлы ОС     =========
+.DS_Store
+Thumbs.db
+
+
+# =========    логи  =========
+*.log
+
+
+# =========    некоторые  файлы Streamlit     =========
+.streamlit/secrets.toml
+
+
+# =========    датасеты и всякое такое     =========
+_yolo_dataset/
+runs/
+runs_yolo/
+wandb/
+запуск.txt
+run_backend.cmd
+run_frontend.cmd
+
+# =========     BLOB-ы некоторые (большие файлы, которые не нужно сохранять в проект)     =========
+data/
+datasets/
+raw_data/
+
+
+# =========     Временный шлак     =========
+tmp/
+temp/
+*.tmp
